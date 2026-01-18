@@ -1,0 +1,343 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navigation from '../components/Navigation.astro';
+import Footer from '../components/Footer.astro';
+
+const whatsappNumber = "5213312874121";
+const whatsappLink = `https://wa.me/${whatsappNumber}`;
+const instagramLink = "https://www.instagram.com/lisart.mx/";
+const facebookLink = "https://www.facebook.com/lisart.mx/";
+---
+
+<Layout
+	title="LISART Academia de Música en Zapopan | Clases para todas las edades"
+	description="Impulsamos a las personas a descubrir que TODOS SOMOS MÚSICA. Experiencias musicales creativas, diversas, placenteras y desafiantes en Zapopan."
+>
+	<Navigation />
+	
+	<!-- Hero Section -->
+	<section class="hero">
+		<div class="container">
+			<div class="hero-content">
+				<p class="hero-location">Academia de música en Zapopan</p>
+				<h1>Todos somos música</h1>
+				<p class="hero-subtitle">
+					Impulsamos a las personas a descubrir que TODOS SOMOS MÚSICA.
+				</p>
+				<div class="hero-ctas">
+					<a href={whatsappLink} target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+						Agendar clase muestra
+					</a>
+					<a href="/clases" class="btn btn-secondary">Ver clases</a>
+				</div>
+				<div class="hero-social">
+					<a href={instagramLink} target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
+						<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+							<path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+							<line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+						</svg>
+					</a>
+					<a href={facebookLink} target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Facebook">
+						<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+						</svg>
+					</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- La música no tiene edad -->
+	<section class="section">
+		<div class="container">
+			<div class="content-block">
+				<h2>La música no tiene edad (y se nota desde la primera clase)</h2>
+				<p class="large-text">
+					Transformamos el deseo de hacer música en ese instante sorprendente de haberlo hecho realidad, a través de experiencias musicales creativas, diversas, placenteras y desafiantes.
+				</p>
+			</div>
+		</div>
+	</section>
+
+	<!-- Programas -->
+	<section class="section section-alt">
+		<div class="container">
+			<h2 class="text-center">Clases para cada etapa</h2>
+			<div class="cards-grid">
+				<div class="card">
+					<h3>Infantil</h3>
+					<p>Somos especialistas en talleres para los pequeños. ¡No hay nada más bonito que descubrir sus talentos desde temprana edad! Ven y descubre cómo desarrollar su lado musical.</p>
+				</div>
+				<div class="card">
+					<h3>Jóvenes</h3>
+					<p>Técnica + repertorio que sí te motiva.</p>
+				</div>
+				<div class="card">
+					<h3>Adultos</h3>
+					<p>Sin presión, con progreso real (sí se puede).</p>
+				</div>
+			</div>
+			<div class="text-center" style="margin-top: var(--spacing-md);">
+				<a href="/clases" class="btn btn-primary">Ver programas</a>
+			</div>
+		</div>
+	</section>
+
+	<!-- Instrumentos / Voz -->
+	<section class="section">
+		<div class="container">
+			<div class="content-block">
+				<h2>Instrumentos, voz y más</h2>
+				<p class="large-text">
+					Exploramos distintos instrumentos y también instrumentos mexicanos como la jarana, además de clases de voz y cursos complementarios.
+				</p>
+				<div style="margin-top: var(--spacing-md);">
+					<a href="/contacto" class="btn btn-secondary">Preguntar por disponibilidad</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Metodología -->
+	<section class="section section-alt">
+		<div class="container">
+			<h2 class="text-center">Aprendes con estructura, pero sin rigidez</h2>
+			<div class="features-grid">
+				<div class="feature">
+					<div class="feature-icon">
+						<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<circle cx="12" cy="12" r="10"></circle>
+							<circle cx="12" cy="12" r="6"></circle>
+							<circle cx="12" cy="12" r="2"></circle>
+						</svg>
+					</div>
+					<h3>Diagnóstico inicial y objetivo claro</h3>
+					<p>Comenzamos entendiendo tu punto de partida y hacia dónde quieres llegar.</p>
+				</div>
+				<div class="feature">
+					<div class="feature-icon">
+						<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+							<polyline points="16 7 22 7 22 13"></polyline>
+						</svg>
+					</div>
+					<h3>Progreso medible (técnica + canciones)</h3>
+					<p>Avanzas con ejercicios técnicos y repertorio que te emociona tocar.</p>
+				</div>
+				<div class="feature">
+					<div class="feature-icon">
+						<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+							<circle cx="9" cy="7" r="4"></circle>
+							<path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+							<path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+						</svg>
+					</div>
+					<h3>Acompañamiento cercano de músicos docentes</h3>
+					<p>Nuestro equipo está formado por músicos que disfrutan enseñar y acompañarte.</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- CTA Final -->
+	<section class="section cta-section">
+		<div class="container">
+			<div class="cta-content">
+				<h2>¿List@ para comenzar?</h2>
+				<p class="large-text">
+					Agenda tu sesión de prueba y empieza este mes.
+				</p>
+				<div class="cta-buttons">
+					<a href={whatsappLink} target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+						Agendar
+					</a>
+					<a href={whatsappLink} target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+						Contactar por WhatsApp
+					</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<Footer />
+</Layout>
+
+<style>
+	.hero {
+		background: var(--color-primary);
+		color: white;
+		padding: var(--spacing-xl) 0;
+		min-height: 70vh;
+		display: flex;
+		align-items: center;
+	}
+
+	.hero-content {
+		max-width: 800px;
+		text-align: center;
+		margin: 0 auto;
+	}
+
+	.hero-location {
+		font-size: 1rem;
+		text-transform: uppercase;
+		letter-spacing: 0.1em;
+		margin-bottom: var(--spacing-sm);
+		opacity: 0.9;
+		color: white;
+	}
+
+	.hero h1 {
+		color: white;
+		margin-bottom: var(--spacing-md);
+	}
+
+	.hero-subtitle {
+		font-size: 1.25rem;
+		color: rgba(255, 255, 255, 0.95);
+		margin-bottom: var(--spacing-lg);
+		line-height: 1.8;
+	}
+
+	.hero-ctas {
+		display: flex;
+		gap: var(--spacing-sm);
+		justify-content: center;
+		flex-wrap: wrap;
+		margin-bottom: var(--spacing-md);
+	}
+
+	.hero-social {
+		display: flex;
+		gap: var(--spacing-md);
+		justify-content: center;
+		align-items: center;
+		margin-top: var(--spacing-md);
+	}
+
+	.hero-social .social-icon {
+		color: white;
+		opacity: 0.9;
+		transition: opacity 0.2s ease, transform 0.2s ease;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+
+	.hero-social .social-icon:hover {
+		opacity: 1;
+		transform: translateY(-2px);
+	}
+
+	.section-alt {
+		background: var(--color-bg-light);
+	}
+
+	.content-block {
+		max-width: 800px;
+		margin: 0 auto;
+		text-align: center;
+	}
+
+	.large-text {
+		font-size: 1.25rem;
+		line-height: 1.8;
+	}
+
+	.text-center {
+		text-align: center;
+	}
+
+	.cards-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+		gap: var(--spacing-md);
+		margin-top: var(--spacing-lg);
+	}
+
+	.card h3 {
+		color: var(--color-primary);
+		margin-bottom: var(--spacing-sm);
+	}
+
+	.features-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+		gap: var(--spacing-lg);
+		margin-top: var(--spacing-lg);
+	}
+
+	.feature {
+		text-align: center;
+	}
+
+	.feature-icon {
+		width: 48px;
+		height: 48px;
+		margin: 0 auto var(--spacing-sm);
+		color: var(--color-primary);
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+
+	.feature h3 {
+		margin-bottom: var(--spacing-sm);
+	}
+
+	.cta-section {
+		background: var(--color-primary);
+		color: white;
+	}
+
+	.cta-content {
+		text-align: center;
+		max-width: 700px;
+		margin: 0 auto;
+	}
+
+	.cta-content h2 {
+		color: white;
+		margin-bottom: var(--spacing-md);
+	}
+
+	.cta-content .large-text {
+		color: rgba(255, 255, 255, 0.95);
+		margin-bottom: var(--spacing-lg);
+	}
+
+	.cta-buttons {
+		display: flex;
+		gap: var(--spacing-sm);
+		justify-content: center;
+		flex-wrap: wrap;
+	}
+
+	.cta-section .btn-secondary {
+		background: white;
+		color: var(--color-primary);
+		border: none;
+	}
+
+	.cta-section .btn-secondary:hover {
+		background: rgba(255, 255, 255, 0.9);
+	}
+
+	@media (max-width: 768px) {
+		.hero {
+			min-height: 60vh;
+			padding: var(--spacing-lg) 0;
+		}
+
+		.hero-subtitle {
+			font-size: 1.125rem;
+		}
+
+		.cards-grid,
+		.features-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+</style>

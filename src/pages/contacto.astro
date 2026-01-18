@@ -1,0 +1,259 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navigation from '../components/Navigation.astro';
+import Footer from '../components/Footer.astro';
+
+const whatsappNumber = "5213312874121";
+const whatsappLink = `https://wa.me/${whatsappNumber}`;
+const phoneNumber = "+52 33 3121 8786";
+const whatsappDisplay = "+52 1 33 1287 4121";
+---
+
+<Layout
+	title="Contacto | LISART Academia de Música Zapopan"
+	description="Contacta con LISART. Escríbenos y te decimos el programa ideal según tu edad, nivel y objetivo. Zapopan, Jalisco."
+>
+	<Navigation />
+	
+	<section class="page-hero">
+		<div class="container">
+			<h1>Contacto</h1>
+			<p class="page-subtitle">
+				¿List@ para empezar? Escríbenos y te decimos el programa ideal según tu edad, nivel y objetivo.
+			</p>
+		</div>
+	</section>
+
+	<section class="section">
+		<div class="container">
+			<div class="contact-grid">
+				<div class="contact-info">
+					<h2>Información de contacto</h2>
+					<div class="contact-item">
+						<h3>Celular</h3>
+						<p>
+							<a href={`tel:${phoneNumber}`}>{phoneNumber}</a>
+						</p>
+					</div>
+					<div class="contact-item">
+						<h3>WhatsApp</h3>
+						<p>
+							<a href={whatsappLink} target="_blank" rel="noopener noreferrer">{whatsappDisplay}</a>
+						</p>
+						<a href={whatsappLink} target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="margin-top: var(--spacing-sm);">
+							Contactar por WhatsApp
+						</a>
+					</div>
+					<div class="contact-item">
+						<h3>Dirección</h3>
+						<p>
+							Av. Sebastián Bach #5604<br />
+							Col. Camichines Vallarta<br />
+							Zapopan, Jalisco, 45030
+						</p>
+					</div>
+				</div>
+				<div class="contact-form-container">
+					<h2>Envíanos un mensaje</h2>
+					<form class="contact-form" id="contact-form">
+						<div class="form-group">
+							<label for="nombre">Nombre *</label>
+							<input type="text" id="nombre" name="nombre" required />
+						</div>
+						<div class="form-group">
+							<label for="edad">Edad del alumno *</label>
+							<input type="number" id="edad" name="edad" min="1" max="120" required />
+						</div>
+						<div class="form-group">
+							<label for="interes">Interés *</label>
+							<select id="interes" name="interes" required>
+								<option value="">Selecciona una opción</option>
+								<option value="instrumento">Instrumento</option>
+								<option value="voz">Voz</option>
+								<option value="ambos">Ambos</option>
+							</select>
+						</div>
+						<div class="form-group">
+							<label for="nivel">Nivel *</label>
+							<select id="nivel" name="nivel" required>
+								<option value="">Selecciona una opción</option>
+								<option value="cero">Cero</option>
+								<option value="basico">Básico</option>
+								<option value="intermedio">Intermedio</option>
+							</select>
+						</div>
+						<div class="form-group">
+							<label for="objetivo">Objetivo *</label>
+							<select id="objetivo" name="objetivo" required>
+								<option value="">Selecciona una opción</option>
+								<option value="hobby">Hobby</option>
+								<option value="profesional">Profesional</option>
+								<option value="presentacion">Presentación</option>
+							</select>
+						</div>
+						<div class="form-group">
+							<label for="telefono">Teléfono / WhatsApp *</label>
+							<input type="tel" id="telefono" name="telefono" required />
+						</div>
+						<div class="form-group">
+							<label for="mensaje">Mensaje</label>
+							<textarea id="mensaje" name="mensaje" rows="5"></textarea>
+						</div>
+						<button type="submit" class="btn btn-primary">Enviar mensaje</button>
+					</form>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<Footer />
+</Layout>
+
+<script>
+	const form = document.getElementById('contact-form');
+	
+	if (form) {
+		form.addEventListener('submit', (e) => {
+			e.preventDefault();
+			
+			const formData = new FormData(form);
+			const data = Object.fromEntries(formData);
+			
+			// Construir mensaje para WhatsApp
+			const message = `Hola, me interesa tomar clases en LISART.\n\n` +
+				`Nombre: ${data.nombre}\n` +
+				`Edad: ${data.edad}\n` +
+				`Interés: ${data.interes}\n` +
+				`Nivel: ${data.nivel}\n` +
+				`Objetivo: ${data.objetivo}\n` +
+				`Teléfono: ${data.telefono}\n` +
+				(data.mensaje ? `Mensaje: ${data.mensaje}` : '');
+			
+			const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+			window.open(whatsappUrl, '_blank');
+			
+			// Opcional: mostrar mensaje de confirmación
+			alert('Redirigiendo a WhatsApp...');
+			form.reset();
+		});
+	}
+</script>
+
+<style>
+	.page-hero {
+		background: var(--color-primary);
+		color: white;
+		padding: var(--spacing-xl) 0;
+		text-align: center;
+	}
+
+	.page-hero h1 {
+		color: white;
+		margin-bottom: var(--spacing-md);
+	}
+
+	.page-subtitle {
+		font-size: 1.25rem;
+		color: rgba(255, 255, 255, 0.95);
+		max-width: 800px;
+		margin: 0 auto;
+		line-height: 1.8;
+	}
+
+	.contact-grid {
+		display: grid;
+		grid-template-columns: 1fr 1.5fr;
+		gap: var(--spacing-xl);
+		margin-top: var(--spacing-lg);
+	}
+
+	.contact-info {
+		background: var(--color-bg-light);
+		border-radius: var(--border-radius-lg);
+		padding: var(--spacing-lg);
+		height: fit-content;
+	}
+
+	.contact-info h2 {
+		margin-bottom: var(--spacing-lg);
+	}
+
+	.contact-item {
+		margin-bottom: var(--spacing-lg);
+	}
+
+	.contact-item h3 {
+		color: var(--color-primary);
+		margin-bottom: var(--spacing-sm);
+		font-size: 1.25rem;
+	}
+
+	.contact-item p {
+		font-size: 1.125rem;
+		line-height: 1.8;
+	}
+
+	.contact-form-container {
+		background: var(--color-bg);
+		border-radius: var(--border-radius-lg);
+		padding: var(--spacing-lg);
+		box-shadow: var(--shadow-md);
+	}
+
+	.contact-form-container h2 {
+		margin-bottom: var(--spacing-lg);
+	}
+
+	.form-group {
+		margin-bottom: var(--spacing-md);
+	}
+
+	.form-group label {
+		display: block;
+		margin-bottom: var(--spacing-xs);
+		font-weight: 600;
+		color: var(--color-text);
+	}
+
+	.form-group input,
+	.form-group select,
+	.form-group textarea {
+		width: 100%;
+		padding: 0.875rem;
+		border: 2px solid var(--color-border);
+		border-radius: var(--border-radius);
+		font-size: 1rem;
+		font-family: inherit;
+		transition: border-color 0.2s ease;
+	}
+
+	.form-group input:focus,
+	.form-group select:focus,
+	.form-group textarea:focus {
+		outline: none;
+		border-color: var(--color-primary);
+	}
+
+	.form-group textarea {
+		resize: vertical;
+		min-height: 120px;
+	}
+
+	.contact-form button {
+		width: 100%;
+		margin-top: var(--spacing-sm);
+	}
+
+	@media (max-width: 968px) {
+		.contact-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+
+	@media (max-width: 768px) {
+		.contact-info,
+		.contact-form-container {
+			padding: var(--spacing-md);
+		}
+	}
+</style>

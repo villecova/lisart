@@ -1,0 +1,166 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navigation from '../components/Navigation.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout
+	title="Nuestra Metodología | LISART Academia de Música"
+	description="En LISART creemos en la música como un impulso personal. Aprendizaje práctico con acompañamiento cercano de músicos docentes."
+>
+	<Navigation />
+	
+	<section class="page-hero">
+		<div class="container">
+			<h1>Nuestra forma de enseñar</h1>
+			<p class="page-subtitle">
+				Impulsamos a las personas a descubrir que TODOS SOMOS MÚSICA. Transformamos el deseo de hacer música en ese instante sorprendente de haberlo hecho realidad, a través de experiencias musicales creativas, diversas, placenteras y desafiantes.
+			</p>
+		</div>
+	</section>
+
+	<section class="section">
+		<div class="container">
+			<h2 class="text-center">Valores</h2>
+			<div class="values-grid">
+				<div class="value-card">
+					<div class="value-icon">
+						<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+							<circle cx="9" cy="7" r="4"></circle>
+							<path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+							<path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+						</svg>
+					</div>
+					<h3>Cercanía y acompañamiento</h3>
+					<p>
+						Estamos contigo en cada paso del proceso. No solo enseñamos técnica, también te acompañamos emocionalmente en tu camino musical.
+					</p>
+				</div>
+				<div class="value-card">
+					<div class="value-icon">
+						<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<path d="M9 18V5l12-2v13"></path>
+							<circle cx="6" cy="18" r="3"></circle>
+							<circle cx="18" cy="16" r="3"></circle>
+						</svg>
+					</div>
+					<h3>Aprendizaje práctico</h3>
+					<p>
+						Tocar música desde temprano. No esperamos a que domines toda la teoría; desde las primeras clases ya estás haciendo música real.
+					</p>
+				</div>
+				<div class="value-card">
+					<div class="value-icon">
+						<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+						</svg>
+					</div>
+					<h3>Comunidad: "todos somos música"</h3>
+					<p>
+						Creemos que la música es para todos, sin importar la edad, el nivel o el objetivo. Todos tenemos música dentro.
+					</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="section section-alt">
+		<div class="container">
+			<div class="content-block">
+				<h2 class="text-center">¿Quieres conocer más?</h2>
+				<p class="large-text text-center">
+					Agenda una clase muestra y descubre cómo trabajamos en LISART.
+				</p>
+				<div class="text-center" style="margin-top: var(--spacing-md);">
+					<a href="/contacto" class="btn btn-primary">Contactar</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<Footer />
+</Layout>
+
+<style>
+	.page-hero {
+		background: var(--color-primary);
+		color: white;
+		padding: var(--spacing-xl) 0;
+		text-align: center;
+	}
+
+	.page-hero h1 {
+		color: white;
+		margin-bottom: var(--spacing-md);
+	}
+
+	.page-subtitle {
+		font-size: 1.25rem;
+		color: rgba(255, 255, 255, 0.95);
+		max-width: 900px;
+		margin: 0 auto;
+		line-height: 1.8;
+	}
+
+	.values-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+		gap: var(--spacing-lg);
+		margin-top: var(--spacing-lg);
+	}
+
+	.value-card {
+		background: var(--color-bg);
+		border-radius: var(--border-radius-lg);
+		padding: var(--spacing-lg);
+		box-shadow: var(--shadow-md);
+		text-align: center;
+		transition: transform 0.2s ease, box-shadow 0.2s ease;
+	}
+
+	.value-card:hover {
+		transform: translateY(-4px);
+		box-shadow: var(--shadow-lg);
+	}
+
+	.value-icon {
+		width: 48px;
+		height: 48px;
+		margin: 0 auto var(--spacing-md);
+		color: var(--color-primary);
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+
+	.value-card h3 {
+		color: var(--color-primary);
+		margin-bottom: var(--spacing-md);
+	}
+
+	.value-card p {
+		font-size: 1.125rem;
+		line-height: 1.8;
+	}
+
+	.content-block {
+		max-width: 800px;
+		margin: 0 auto;
+	}
+
+	.text-center {
+		text-align: center;
+	}
+
+	.large-text {
+		font-size: 1.25rem;
+		line-height: 1.8;
+	}
+
+	@media (max-width: 768px) {
+		.values-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+</style>

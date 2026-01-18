@@ -1,0 +1,149 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navigation from '../components/Navigation.astro';
+import Footer from '../components/Footer.astro';
+
+const whatsappNumber = "5213312874121";
+const whatsappLink = `https://wa.me/${whatsappNumber}`;
+const phoneNumber = "+52 33 3121 8786";
+const whatsappDisplay = "+52 1 33 1287 4121";
+---
+
+<Layout
+	title="Preguntas Frecuentes | LISART Academia de Música"
+	description="Resuelve tus dudas sobre nuestras clases de música en Zapopan. Edades, instrumentos, horarios y más."
+>
+	<Navigation />
+	
+	<section class="page-hero">
+		<div class="container">
+			<h1>Preguntas frecuentes</h1>
+		</div>
+	</section>
+
+	<section class="section">
+		<div class="container">
+			<div class="faq-container">
+				<div class="faq-item">
+					<h3>¿A partir de qué edad puedo entrar?</h3>
+					<p>
+						Tenemos opciones para distintas edades; dinos la edad y objetivo y te recomendamos el mejor inicio.
+					</p>
+				</div>
+				<div class="faq-item">
+					<h3>¿Necesito instrumento propio?</h3>
+					<p>
+						Recomendado, pero si estás empezando podemos orientarte antes de comprar.
+					</p>
+				</div>
+				<div class="faq-item">
+					<h3>¿Cuánto dura cada clase?</h3>
+					<p>
+						Depende del programa; te damos opciones al contactarnos.
+					</p>
+				</div>
+				<div class="faq-item">
+					<h3>¿Dónde están ubicados?</h3>
+					<p>
+						Av. Sebastián Bach #5604, Col. Camichines Vallarta, Zapopan, Jalisco, 45030.
+					</p>
+				</div>
+				<div class="faq-item">
+					<h3>¿Cómo agendo?</h3>
+					<p>
+						Por WhatsApp o llamada. Puedes contactarnos al <a href={`tel:${phoneNumber}`}>{phoneNumber}</a> o escribirnos por <a href={whatsappLink} target="_blank" rel="noopener noreferrer">WhatsApp ({whatsappDisplay})</a>.
+					</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="section section-alt">
+		<div class="container">
+			<div class="cta-box">
+				<h2>¿Tienes más preguntas?</h2>
+				<p>Estamos aquí para ayudarte. Contáctanos y te responderemos a la brevedad.</p>
+				<a href="/contacto" class="btn btn-primary">Ir a contacto</a>
+			</div>
+		</div>
+	</section>
+
+	<Footer />
+</Layout>
+
+<style>
+	.page-hero {
+		background: var(--color-primary);
+		color: white;
+		padding: var(--spacing-xl) 0;
+		text-align: center;
+	}
+
+	.page-hero h1 {
+		color: white;
+	}
+
+	.faq-container {
+		max-width: 800px;
+		margin: 0 auto;
+	}
+
+	.faq-item {
+		background: var(--color-bg);
+		border-radius: var(--border-radius-lg);
+		padding: var(--spacing-lg);
+		margin-bottom: var(--spacing-md);
+		box-shadow: var(--shadow-sm);
+		border-left: 4px solid var(--color-primary);
+	}
+
+	.faq-item h3 {
+		color: var(--color-primary);
+		margin-bottom: var(--spacing-sm);
+		font-size: 1.5rem;
+	}
+
+	.faq-item p {
+		font-size: 1.125rem;
+		line-height: 1.8;
+		margin: 0;
+	}
+
+	.faq-item a {
+		color: var(--color-primary);
+		font-weight: 600;
+	}
+
+	.cta-box {
+		background: var(--color-bg);
+		border-radius: var(--border-radius-lg);
+		padding: var(--spacing-xl);
+		text-align: center;
+		box-shadow: var(--shadow-lg);
+		max-width: 700px;
+		margin: 0 auto;
+	}
+
+	.cta-box h2 {
+		margin-bottom: var(--spacing-md);
+	}
+
+	.cta-box p {
+		margin-bottom: var(--spacing-lg);
+		font-size: 1.125rem;
+	}
+
+	@media (max-width: 768px) {
+		.faq-item {
+			padding: var(--spacing-md);
+		}
+
+		.faq-item h3 {
+			font-size: 1.25rem;
+		}
+
+		.cta-box {
+			padding: var(--spacing-md);
+		}
+	}
+</style>

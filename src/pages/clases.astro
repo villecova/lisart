@@ -1,0 +1,138 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navigation from '../components/Navigation.astro';
+import Footer from '../components/Footer.astro';
+
+const whatsappNumber = "5213312874121";
+const whatsappLink = `https://wa.me/${whatsappNumber}`;
+---
+
+<Layout
+	title="Clases de Música en Zapopan | LISART"
+	description="Programas de música para niños, jóvenes y adultos en Zapopan. Avanzas con guía, práctica y repertorio que te emociona."
+>
+	<Navigation />
+	
+	<section class="page-hero">
+		<div class="container">
+			<h1>Clases de música en Zapopan</h1>
+			<p class="page-subtitle">
+				Programas para niños, jóvenes y adultos. Avanzas con guía, práctica y repertorio que te emociona.
+			</p>
+		</div>
+	</section>
+
+	<section class="section">
+		<div class="container">
+			<div class="programs-grid">
+				<div class="program-card">
+					<h2>Iniciación (desde cero)</h2>
+					<p>
+						Aprende postura, ritmo, coordinación y lectura básica (si la necesitas). Saldrás con tus primeras canciones reales.
+					</p>
+				</div>
+				<div class="program-card">
+					<h2>Intermedio</h2>
+					<p>
+						Técnica + recursos para tocar con más seguridad: dinámica, tempo, limpieza y musicalidad.
+					</p>
+				</div>
+				<div class="program-card">
+					<h2>Acompañamiento por objetivos</h2>
+					<p>
+						¿Quieres tocar en reuniones, entrar a una banda, mejorar tu oído o preparar una presentación? Armamos ruta.
+					</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="section section-alt">
+		<div class="container">
+			<div class="cta-box">
+				<h2>¿List@ para comenzar?</h2>
+				<p>Contacta con nosotros para conocer más detalles sobre nuestros programas y horarios disponibles.</p>
+				<a href={whatsappLink} target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+					Agendar clase muestra
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<Footer />
+</Layout>
+
+<style>
+	.page-hero {
+		background: var(--color-primary);
+		color: white;
+		padding: var(--spacing-xl) 0;
+		text-align: center;
+	}
+
+	.page-hero h1 {
+		color: white;
+		margin-bottom: var(--spacing-md);
+	}
+
+	.page-subtitle {
+		font-size: 1.25rem;
+		color: rgba(255, 255, 255, 0.95);
+		max-width: 800px;
+		margin: 0 auto;
+	}
+
+	.programs-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+		gap: var(--spacing-lg);
+		margin-top: var(--spacing-lg);
+	}
+
+	.program-card {
+		background: var(--color-bg);
+		border-radius: var(--border-radius-lg);
+		padding: var(--spacing-lg);
+		box-shadow: var(--shadow-md);
+		border-left: 4px solid var(--color-primary);
+	}
+
+	.program-card h2 {
+		color: var(--color-primary);
+		margin-bottom: var(--spacing-md);
+	}
+
+	.program-card p {
+		font-size: 1.125rem;
+		line-height: 1.8;
+	}
+
+	.cta-box {
+		background: var(--color-bg);
+		border-radius: var(--border-radius-lg);
+		padding: var(--spacing-xl);
+		text-align: center;
+		box-shadow: var(--shadow-lg);
+		max-width: 700px;
+		margin: 0 auto;
+	}
+
+	.cta-box h2 {
+		margin-bottom: var(--spacing-md);
+	}
+
+	.cta-box p {
+		margin-bottom: var(--spacing-lg);
+		font-size: 1.125rem;
+	}
+
+	@media (max-width: 768px) {
+		.programs-grid {
+			grid-template-columns: 1fr;
+		}
+
+		.cta-box {
+			padding: var(--spacing-md);
+		}
+	}
+</style>

@@ -1,0 +1,143 @@
+---
+const whatsappNumber = "5213312874121";
+const whatsappLink = `https://wa.me/${whatsappNumber}`;
+const phoneNumber = "+52 33 3121 8786";
+const whatsappDisplay = "+52 1 33 1287 4121";
+const instagramLink = "https://www.instagram.com/lisart.mx/";
+const facebookLink = "https://www.facebook.com/lisart.mx/";
+---
+
+<footer class="footer">
+	<div class="container">
+		<div class="footer-content">
+			<div class="footer-section">
+				<h3>LISART</h3>
+				<p>Academia de música en Zapopan</p>
+				<p class="footer-tagline">Todos somos música</p>
+				<div class="footer-social">
+					<a href={instagramLink} target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
+						<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+							<path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+							<line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+						</svg>
+					</a>
+					<a href={facebookLink} target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Facebook">
+						<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+						</svg>
+					</a>
+				</div>
+			</div>
+			<div class="footer-section">
+				<h4>Enlaces</h4>
+				<ul>
+					<li><a href="/">Inicio</a></li>
+					<li><a href="/clases">Clases</a></li>
+					<li><a href="/metodologia">Metodología</a></li>
+					<li><a href="/faq">FAQ</a></li>
+					<li><a href="/contacto">Contacto</a></li>
+				</ul>
+			</div>
+			<div class="footer-section">
+				<h4>Contacto</h4>
+				<p>
+					<a href={`tel:${phoneNumber}`}>{phoneNumber}</a>
+				</p>
+				<p>
+					<a href={whatsappLink} target="_blank" rel="noopener noreferrer">{whatsappDisplay}</a>
+				</p>
+				<p>
+					Av. Sebastián Bach #5604<br />
+					Col. Camichines Vallarta<br />
+					Zapopan, Jalisco, 45030
+				</p>
+			</div>
+		</div>
+		<div class="footer-bottom">
+			<p>&copy; {new Date().getFullYear()} LISART. Todos los derechos reservados.</p>
+		</div>
+	</div>
+</footer>
+
+<style>
+	.footer {
+		background: var(--color-text);
+		color: white;
+		padding: var(--spacing-xl) 0 var(--spacing-md);
+		margin-top: var(--spacing-xl);
+	}
+
+	.footer-content {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+		gap: var(--spacing-lg);
+		margin-bottom: var(--spacing-lg);
+	}
+
+	.footer-section h3,
+	.footer-section h4 {
+		color: white;
+		margin-bottom: var(--spacing-sm);
+	}
+
+	.footer-section p {
+		color: rgba(255, 255, 255, 0.8);
+		margin-bottom: var(--spacing-xs);
+	}
+
+	.footer-tagline {
+		font-weight: 600;
+		color: white !important;
+		margin-bottom: var(--spacing-md) !important;
+	}
+
+	.footer-social {
+		display: flex;
+		gap: var(--spacing-sm);
+		margin-top: var(--spacing-sm);
+	}
+
+	.footer-social .social-icon {
+		color: rgba(255, 255, 255, 0.8);
+		transition: color 0.2s ease, transform 0.2s ease;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		padding: 0.5rem;
+	}
+
+	.footer-social .social-icon:hover {
+		color: white;
+		transform: translateY(-2px);
+	}
+
+	.footer-section ul {
+		list-style: none;
+		padding: 0;
+	}
+
+	.footer-section ul li {
+		margin-bottom: var(--spacing-xs);
+	}
+
+	.footer-section a {
+		color: rgba(255, 255, 255, 0.8);
+		transition: color 0.2s ease;
+	}
+
+	.footer-section a:hover {
+		color: white;
+	}
+
+	.footer-bottom {
+		border-top: 1px solid rgba(255, 255, 255, 0.2);
+		padding-top: var(--spacing-md);
+		text-align: center;
+	}
+
+	.footer-bottom p {
+		color: rgba(255, 255, 255, 0.6);
+		margin: 0;
+	}
+</style>
